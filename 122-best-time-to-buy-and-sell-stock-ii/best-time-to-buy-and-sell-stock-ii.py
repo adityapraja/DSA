@@ -6,9 +6,8 @@ class Solution:
         for i in range(len(prices)):
             if buy < prices[i]:
                 profit += prices[i] - buy
-                buy = prices[i]
-            else:
-                buy = prices[i]
+                
+            buy = prices[i]
             
 
         return profit
