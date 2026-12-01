@@ -3,8 +3,9 @@ class Solution:
         reach = 0
 
         for i in range(len(nums)):
-            if reach < i:
+            if i > reach:
                 return False
+        
             reach = max(reach,i + nums[i])        
         
         return True
