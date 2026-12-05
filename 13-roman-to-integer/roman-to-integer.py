@@ -1,13 +1,13 @@
 class Solution:
     def romanToInt(self, s: str) -> int:
         val = {'I': 1,'V': 5,'X': 10,'L': 50,'C': 100,'D': 500,'M': 1000}
-        value = 0
+        total = 0
         for i in range(len(s)):
             
-            if i+1 < len(s) and val.get(s[i]) < val.get(s[i+1]):
-                value -= val.get(s[i])
+            if i+1 < len(s) and val[s[i]] < val[s[i+1]]:
+                total -= val[s[i]]
             else:
-                value += val.get(s[i])
+                total += val[s[i]]
             
 
-        return value
+        return total
