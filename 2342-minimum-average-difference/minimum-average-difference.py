@@ -17,5 +17,7 @@ class Solution:
             if dist < mindiff:
                 mindiff = dist
                 minIndex = i
+                if dist == 0:
+                    break
 
         return minIndex
