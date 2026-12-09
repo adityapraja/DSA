@@ -3,7 +3,6 @@ class Solution:
         chars = set()
         l = 0
         longestStr = 0
-        length = 0 
         for r in range(len(s)):
             while s[r] in chars:
                 chars.remove(s[l])
