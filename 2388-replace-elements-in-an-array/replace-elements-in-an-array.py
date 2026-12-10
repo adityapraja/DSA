@@ -4,11 +4,10 @@ class Solution:
         for i in range(len(nums)):
             numIndex[nums[i]] = i       
 
-        for [oldVal,newVal] in operations:
+        for oldVal,newVal in operations:
             index = numIndex[oldVal]
             nums[index] = newVal
-            numIndex[newVal] = index
             numIndex.pop(oldVal)
-             
+            numIndex[newVal] = index 
         
         return nums
