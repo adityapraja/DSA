@@ -6,14 +6,12 @@
 
 class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
-        curr = head
-        dup = set()
-        while curr:
-            if curr not in dup:
-                dup.add(curr)
-            else:
+        s, f = head, head
+
+        while f and f.next:
+            s = s.next
+            f = f.next.next
+            if s == f:
                 return True
-            
-            curr = curr.next
-            
+
         return False
